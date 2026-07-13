@@ -1,0 +1,4 @@
+﻿Metric,Value
+XGBoost Val RMSLE,0.377227
+LightGBM Val RMSLE,0.374792
+Improvement,No improvement

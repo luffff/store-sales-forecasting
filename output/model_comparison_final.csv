@@ -1,0 +1,4 @@
+﻿Model,Val_RMSLE,Description,Sub_File
+LightGBM (baseline),0.374792,"Original model, 500 rounds, lr=0.05, 63 leaves",submission.csv
+XGBoost (hist),0.377227,"Histogram-based, 300 rounds, lr=0.10, depth=6",submission_xgboost.csv
+Ensemble (LGB + XGB),~0.374 (estimated),Weighted average (50.2% LGB + 49.8% XGB),submission_ensemble.csv

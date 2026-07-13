@@ -1,0 +1,4 @@
+﻿Metric,Value
+Validation RMSLE,0.374792
+Model,"LightGBM (500 rounds, 63 leaves, lr=0.05)"
+Num Features,65
