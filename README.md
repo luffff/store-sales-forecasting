@@ -78,6 +78,4 @@ python scripts/04_xgboost_final.py
 
 ---
 
-## 许可证
 
-MIT License
